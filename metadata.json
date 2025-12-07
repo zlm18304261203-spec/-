@@ -1,0 +1,5 @@
+{
+  "name": "WeChat MP to n8n Generator",
+  "description": "A specialized editor to generate WeChat Official Account styled articles using Gemini, exporting ready-to-use code for n8n workflows.",
+  "requestFramePermissions": []
+}
